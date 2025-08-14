@@ -1,0 +1,16 @@
+# Go
+bin/
+*.test
+*.out
+
+# IDE/OS
+.idea/
+.vscode/
+.DS_Store
+
+# env и локальные оверрайды
+.env
+docker-compose.override.yml
+
+# прочее
+*.log
